@@ -1,0 +1,36 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# MediaPipe model (auto-downloaded on first run, see main.py)
+pose_landmarker_lite.task
+
+# Workout session recordings (may contain personal data)
+sessions/*.json
+
+# Claude Code local settings
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc temp files
+_smoke_test.py
+_app_out.txt
+_app_err.txt
